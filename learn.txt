@@ -1,0 +1,11 @@
+database query
+   insert
+   update
+   select
+   delete
+
+
+
+   check for null logic operation
+
+   you only use bind with prepare .
