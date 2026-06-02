@@ -25,6 +25,8 @@ if($_SERVER['REQUEST_METHOD'] ==='POST'){
     // var_dump($_FILE);
     // echo '</pre>';
 
+//    <br></br>
+
 
     
     //check if name, price and quantity are provided before inserting to database
